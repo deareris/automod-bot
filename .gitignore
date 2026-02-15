@@ -1,0 +1,4 @@
+.env
+__pycache__
+automod.json
+.bash_history
